@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="نجمة Walaa Nasser Abu Dais - إهداء خاص مع شهادة وصورة وخريطة تفاعلية للسماء.">
+    <meta name="keywords" content="نجمة, شهادة, Walaa Nasser Abu Dais, خريطة السماء, هدية">
+    <title>نجمة Walaa Nasser Abu Dais</title>
+    <style>
+        :root {
+            --gold: #FFD700;
+            --gold-light: #ffe799;
+            --bg-dark: #181c2b;
+            --bg-card: rgba(35, 40, 70, 0.97);
+            --text-light: #fff9cc;
+        }
+        body {
+            margin: 0;
+            background: radial-gradient(ellipse at top, var(--bg-dark) 60%, #000 100%);
+            color: var(--gold);
+            font-family: 'Cairo', 'Arial', sans-serif;
+            min-height: 100vh;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+        header {
+            padding: 40px 10px 20px;
+            background: rgba(24, 28, 43, 0.9);
+            box-shadow: 0 4px 24px rgba(24, 28, 43, 0.7);
+            border-bottom: 2px solid var(--gold);
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            margin: 0;
+            text-shadow: 0 2px 8px #000;
+            transition: color 0.3s;
+        }
+        h1:hover {color: var(--gold-light);}
+        .certificate-img {
+            margin: 35px auto 20px;
+            display: block;
+            max-width: 370px;
+            width: 96%;
+            border: 4px solid var(--gold);
+            border-radius: 12px;
+            box-shadow: 0 4px 30px #000c;
+            background: #232846;
+        }
+        .profile-img-container {
+            display: flex;
+            justify-content: center;
+            margin: 24px auto 0;
+        }
+        .profile-img {
+            max-width: 260px;
+            width: 96%;
+            border-radius: 18px;
+            border: 3px solid var(--gold);
+            box-shadow: 0 4px 28px #000a, 0 2px 18px #FFD70055;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .profile-img:hover {
+            transform: scale(1.04) rotate(-1deg);
+            box-shadow: 0 10px 44px #000d, 0 4px 28px #FFD70077;
+        }
+        .star-info {
+            background: var(--bg-card);
+            border-radius: 14px;
+            margin: 25px auto 30px;
+            max-width: 600px;
+            box-shadow: 0 4px 30px #0009;
+            padding: 32px 24px;
+            font-size: 1.4rem;
+            line-height: 2;
+            text-align: center;
+        }
+        .star-coord {
+            font-size: 1.1rem;
+            color: var(--gold-light);
+            margin-bottom: 18px;
+        }
+        .birthday {
+            color: var(--text-light);
+            font-size: 1.18rem;
+            margin-bottom: 14px;
+        }
+        .dedication {
+            font-style: italic;
+            color: var(--gold-light);
+            margin: 0;
+            font-size: 1.05rem;
+        }
+        .sky-map-header {
+            font-size: 1.3rem;
+            margin: 0 auto 16px;
+            letter-spacing: 1px;
+            font-weight: bold;
+            text-shadow: 0 2px 6px #000a;
+            text-align: center;
+        }
+        iframe {
+            width: 98%;
+            height: 520px;
+            display: block;
+            margin: 0 auto 40px;
+            border: 3px solid var(--gold);
+            border-radius: 12px;
+            box-shadow: 0 2px 18px #000b, 0 0 20px var(--gold-light);
+        }
+        /* ----------- Goto Star Section ----------- */
+        .goto-star-section {
+            background: var(--bg-card);
+            border-radius: 14px;
+            padding: 28px 22px;
+            max-width: 600px;
+            margin: 40px auto;
+            text-align: center;
+            box-shadow: 0 4px 30px #000a;
+            color: var(--gold);
+            animation: fadeInUp 1s ease;
+        }
+        .goto-star-section h2 {
+            margin-bottom: 12px;
+            font-size: 1.8rem;
+            color: var(--gold);
+            text-shadow: 0 2px 6px #000a;
+        }
+        .goto-star-section p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 18px;
+            color: var(--text-light);
+        }
+        .coords-box {
+            display: inline-block;
+            background: #232846;
+            border: 2px solid var(--gold);
+            border-radius: 8px;
+            padding: 10px 14px;
+            font-size: 1.05rem;
+            color: #fff;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 14px #000a;
+        }
+        .goto-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--gold), #f5c400);
+            color: #22263a;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 18px #FFD70066;
+            transition: all 0.3s ease;
+        }
+        .goto-btn:hover {
+            transform: scale(1.06);
+            box-shadow: 0 6px 24px #FFD700aa;
+        }
+        @keyframes fadeInUp {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+        @media (max-width: 700px) {
+            .star-info {padding: 17px 7px; font-size: 1.08rem;}
+            .certificate-img, .profile-img {max-width: 98%;}
+            iframe {height: 330px;}
+            h1 {font-size: 2rem;}
+            .goto-star-section {padding: 13px 5px;}
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>🌟 نجمة Walaa Nasser Abu Dais 🌟</h1>
+    </header>
+
+    <img class="certificate-img" src="certificate.jpg" alt="شهادة نجمة Walaa Nasser Abu Dais">
+
+    <div class="profile-img-container">
+        <img class="profile-img" src="user-image-1.jpg" alt="صورة Walaa Nasser Abu Dais" loading="lazy">
+    </div>
+    
+    <section class="star-info">
+        <div class="star-coord">
+            الإحداثيات: RA 19h 28m 42.04s | Dec +18° 47′ 55.1″
+        </div>
+        <div class="birthday">
+            تمت تسمية هذه النجمة تكريمًا لميلادك في <b>15 أغسطس 2005</b>
+        </div>
+        <div class="dedication">
+            "نتمنى لك يومًا مليئًا بالفرح ولحظات لامعة!"
+        </div>
+    </section>
+
+    <!-- قسم الوصول إلى النجمة -->
+    <section class="goto-star-section">
+        <h2>🔭 استكشف نجمتك الآن</h2>
+        <p>
+            لعرض نجمتك على خريطة السماء، اضغط الزر أدناه لفتح Stellarium Web، 
+            ثم استخدم أيقونة <b>🔍 البحث</b> في أعلى اليمين وأدخل:
+        </p>
+        <div class="coords-box">
+            <span><b>RA:</b> 19h 28m 42.04s</span> | 
+            <span><b>Dec:</b> +18° 47′ 55.1″</span>
+        </div>
+        <a class="goto-btn" href="https://stellarium-web.org/" target="_blank" rel="noopener noreferrer">
+            🚀 انتقل إلى Stellarium Web
+        </a>
+    </section>
+    <!-- نهاية القسم -->
+
+    <div class="sky-map-header">خريطة السماء التفاعلية</div>
+    <iframe src="https://stellarium-web.org/"></iframe>
+</body>
+</html>
